@@ -4,12 +4,14 @@ on:
   pull_request:
     branches: [main]
     paths:
-      - "environments/**"
+      - "**.tf"
+      - "**.tfvars"
       - ".github/workflows/**"
   push:
     branches: [main]
     paths:
-      - "environments/**"
+      - "**.tf"
+      - "**.tfvars"
   workflow_dispatch:
 
 permissions:
