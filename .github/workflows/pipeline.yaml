@@ -51,7 +51,7 @@ jobs:
       - name: Init
         run: terraform init -input=false
 
-      - name: Validate
+      - name: Validate terraform code
         run: terraform validate
 
       - uses: terraform-linters/setup-tflint@v4
