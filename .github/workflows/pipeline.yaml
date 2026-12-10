@@ -4,12 +4,14 @@ on:
   pull_request:
     branches: [main]
     paths:
-      - "environments/**"
+      - "**.tf"
+      - "**.tfvars"
       - ".github/workflows/**"
   push:
     branches: [main]
     paths:
-      - "environments/**"
+      - "**.tf"
+      - "**.tfvars"
   workflow_dispatch:
 
 permissions:
@@ -20,7 +22,7 @@ permissions:
 env:
   TF_VERSION: 1.13.3
   AWS_REGION: ap-south-1
-  TF_DIR: environments/prod
+  TF_DIR: .
 
 # PR runs can be cancelled by newer pushes; runs on main are never cancelled
 concurrency:

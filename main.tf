@@ -47,7 +47,7 @@ module "eks" {
   # Gives your own IAM identity kubectl access (see note below)
   access_entries = {
     me = {
-      principal_arn = "arn:aws:iam::<account-id>:user/<your-user>"
+      principal_arn = "arn:aws:iam::344367180490:user/terraform"
       policy_associations = {
         admin = {
           policy_arn   = "arn:aws:eks::aws:cluster-access-policy/AmazonEKSClusterAdminPolicy"
