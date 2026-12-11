@@ -50,7 +50,7 @@ jobs:
       - name: Format check
         run: terraform fmt -check -recursive
 
-      - name: Init
+      - name: Terraform Init
         run: terraform init -input=false
 
       - name: Validate terraform code
